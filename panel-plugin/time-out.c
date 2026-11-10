@@ -427,7 +427,11 @@ time_out_about (XfcePanelPlugin *plugin)
     NULL
   };
 
-  gtk_show_about_dialog (GTK_WINDOW (gtk_widget_get_toplevel (GTK_WIDGET (plugin))),
+#if LIBXFCE4PANEL_CHECK_VERSION(4, 21, 4)
+  xfce_panel_gtk_show_about_dialog (
+#else
+  gtk_show_about_dialog (NULL,
+#endif
                          "authors", authors,
                          "comments", _("Xfce Panel plugin for taking a break from computer work every now and then."),
                          "destroy-with-parent", TRUE,
