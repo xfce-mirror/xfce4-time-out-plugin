@@ -140,7 +140,7 @@ msgstr "Rādīt sekundes"
 
 #: panel-plugin/time-out.c:1069
 msgid "Failed to lock screen"
-msgstr "Neizdevās bloķēt ekrānu"
+msgstr "Neizdevās slēgt ekrānu"
 
 #. Create postpone button
 #: panel-plugin/time-out-lock-screen.c:259
@@ -159,7 +159,7 @@ msgstr "_Atsākt"
 
 #: panel-plugin/time-out-lock-screen.c:328
 msgid "Failed to grab input for Time Out lock screen"
-msgstr "Neizdevās satvert ievadi Time Out bloķēšanas ekrānam"
+msgstr "Neizdevās satvert ievadi Time Out slēgšanas ekrānam"
 
 #: panel-plugin/time-out-countdown.c:386
 msgid "The break is over."
