@@ -5,6 +5,7 @@
 # Translators:
 # Iris Ilexiris <iris.ilexiris@gmail.com>, 2017
 # Robin van der Vliet <info@robinvandervliet.com>, 2016
+# Robin van der Vliet <info@robinvandervliet.com>, 2016
 # Warut Bunprasert <warut.b@disroot.org>, 2025
 msgid ""
 msgstr ""
@@ -33,7 +34,7 @@ msgstr "Havi paŭzon nun"
 #. Create menu item for resetting the timer
 #: panel-plugin/time-out.c:282
 msgid "Reset timer"
-msgstr "Rekomencigi horloĝon"
+msgstr "Restarigi la tempomezurilon"
 
 #. Create menu item for enabling/disabling the countdown
 #: panel-plugin/time-out.c:290
@@ -43,12 +44,12 @@ msgstr "Aktiva"
 #. Update tooltips
 #: panel-plugin/time-out.c:354
 msgid "Paused"
-msgstr "Haltita"
+msgstr "Paŭzigita"
 
 #: panel-plugin/time-out.c:432
 msgid ""
 "Xfce Panel plugin for taking a break from computer work every now and then."
-msgstr "Panela kromprogramo por XFCE, havi paŭzojn laŭregule"
+msgstr "Panela kromprogramo de Xfce por de tempo al tempo paŭzi de la laboro ĉe la komputilo."
 
 #: panel-plugin/time-out.c:437
 msgid "translator-credits"
@@ -96,7 +97,7 @@ msgstr "Prokrasta daŭro:"
 #. Create behaviour section
 #: panel-plugin/time-out.c:582
 msgid "Behaviour"
-msgstr "Agimaniero"
+msgstr "Konduto"
 
 #. Create postpone check button
 #: panel-plugin/time-out.c:593
@@ -116,12 +117,12 @@ msgstr "Aspekto"
 #. Create note label
 #: panel-plugin/time-out.c:618
 msgid "Note: Icon and time cannot be hidden simultaneously."
-msgstr "Rimako: Bildsimbolo kaj tempo ne povas esti kaŝita samtempe."
+msgstr "Noto: Bildsimbolo kaj tempo ne povas esti kaŝitaj samtempe."
 
 #. Create display icon check button
 #: panel-plugin/time-out.c:623
 msgid "Display icon"
-msgstr "Montri piktogramon"
+msgstr "Montri bildsimbolon"
 
 #. Create display time check button
 #: panel-plugin/time-out.c:630
@@ -140,7 +141,7 @@ msgstr "Montri sekundojn"
 
 #: panel-plugin/time-out.c:1069
 msgid "Failed to lock screen"
-msgstr ""
+msgstr "Malsukcesis ŝlosi la ekranon"
 
 #. Create postpone button
 #: panel-plugin/time-out-lock-screen.c:259
@@ -150,7 +151,7 @@ msgstr "_Prokrasti"
 #. Create lock button
 #: panel-plugin/time-out-lock-screen.c:265
 msgid "_Lock"
-msgstr ""
+msgstr "Ŝ_losi"
 
 #. Create resume button
 #: panel-plugin/time-out-lock-screen.c:271
@@ -159,11 +160,11 @@ msgstr "_Rekomenci"
 
 #: panel-plugin/time-out-lock-screen.c:328
 msgid "Failed to grab input for Time Out lock screen"
-msgstr ""
+msgstr "Malsukcesis kapti enigon por la ŝlosekrano de Time Out"
 
 #: panel-plugin/time-out-countdown.c:386
 msgid "The break is over."
-msgstr "La paŭzo finita."
+msgstr "La paŭzo finiĝis."
 
 #. Hours:minutes:seconds
 #: panel-plugin/time-out-countdown.c:408
@@ -229,4 +230,4 @@ msgstr "Tempo restanta: %s %s %s"
 
 #: panel-plugin/xfce4-time-out-plugin.desktop.in:6
 msgid "Automatically controlled time outs and breaks"
-msgstr "Aŭtomate direktaj paŭzoj"
+msgstr "Aŭtomate regataj tempolimoj kaj paŭzoj"
